@@ -40,6 +40,6 @@ public abstract class CocheDeCarreras {
         System.out.println("\n ------------ Coche de Carrera ------------" +
                 "\n- Marca: " + marca +
                 "\n- Modelo: " + modelo +
-                "\n- Velocidad Maxima: " + velocidadMaxima + " Klm/h");
+                "\n- Velocidad Maxima: " + velocidadMaxima + " Km/h");
     }
 }
